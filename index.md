@@ -6,7 +6,7 @@ title: Last Word Privacy Policy
 
 Effective December 18, 2026
 
-Last Word is an independent Atlassian Forge app operated by Siddhartha Khuntia. It helps a person who is leaving a team, changing role or going on long leave find the work only they know, answer questions about it, and publish a handover page in Confluence. Successors can then search what the leaver wrote. This policy covers the app and this policy page. See also the [terms of service](terms).
+Last Word is an independent Atlassian Forge app operated by Siddhartha Khuntia. It helps a person who is leaving a team, changing role or going on long leave find the work only they know, answer questions about it, and publish a handover page in Confluence. Successors can then search what the leaver wrote. This policy covers the app and this policy page. See also the [terms of service](terms/).
 
 ## Data Last Word processes
 
@@ -20,7 +20,7 @@ Last Word runs on Atlassian Forge and uses Atlassian's Confluence, Jira, Teamwor
 
 Last Word does not use analytics or advertising and does not send data to any service outside Atlassian. Forge logs record operational information such as item counts, error codes and which data source was used. Last Word avoids putting page text, answers and names in logs. The developer can use these logs to troubleshoot the app, subject to the installation's log-sharing settings.
 
-GitHub Pages hosts this policy. GitHub may process IP addresses and request information to deliver the site, and it handles visits to the support tracker and anything submitted there. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+Cloudflare hosts this policy. Last Word adds no analytics to this page. Cloudflare may process IP addresses and request information to deliver and protect the site. GitHub handles visits to the support tracker and information users submit there. See the [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/) and [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Retention and your choices
 

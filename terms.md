@@ -6,7 +6,7 @@ title: Last Word Terms of Service
 
 Effective December 18, 2026
 
-Last Word is an independent Atlassian Forge app operated by Siddhartha Khuntia ("the developer"). By installing or using it you agree to these terms. How the app handles data is described in the [privacy policy](./).
+Last Word is an independent Atlassian Forge app operated by Siddhartha Khuntia ("the developer"). By installing or using it you agree to these terms. How the app handles data is described in the [privacy policy](../).
 
 ## Using Last Word
 
